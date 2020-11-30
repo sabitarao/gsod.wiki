@@ -17,14 +17,16 @@ The first time I met the project mentors Paul Schütze and Simon Spannagel on a 
 
 ## About the project
 
-### Project Requirements
+### Project requirements
 
-### Initial Proposal vs Actual Output
+### Initial proposal vs Actual output
 
 ### Challenges
-
-### Open Tasks (to-do)
 
 ### Accomplishments
 
 ## Summary
+
+### Highlights
+
+### Open tasks
