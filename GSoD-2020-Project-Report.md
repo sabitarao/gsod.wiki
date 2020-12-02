@@ -28,7 +28,7 @@ In my [GSoD application](https://developers.google.com/season-of-docs/docs/parti
 * A restructured and reviewed user manual which separates content intended for users and developers, and includes previously missing information. 
 * A tutorials workflow from available examples of how-to documentation, FAQs, and commonly-faced issues.
 
-### Accomplishments
+## Accomplishments
 Of my 3 proposed tasks, I've successfully completed the first 2, as seen in [this website](https://srao.web.cern.ch/srao/). The main features of this website are:
 * The user manual caters to users of different levels (novice, advanced, and developers).
 * The website allows seamless content search across the restructured user manual, code reference, and news articles.
@@ -37,14 +37,67 @@ Of my 3 proposed tasks, I've successfully completed the first 2, as seen in [thi
 I had to revise my proposal and exclude the tutorials task early in the project, as it needed more time than I'd originally planned.
 
 ### Challenges
-* Working with multiple repositories: being new to git and CMake, it took me the entire Community Bonding phase (Aug-Sep) to understand the current workflow and how to maintain it as far as possible.
-* Running Allpix Squared on Windows Subsystem for Linux (WSL): To test the existing documentation, I attempted to run AP2 on WSL and ran into quite a few issues. Eventually, I did manage to run an instance of AP2 on Ubuntu for Windows. Happy to report that the existing documentation needed no fixing! There is scope for enhancing the content for Windows users, in future.
-* Figuring out how to display LaTeX with first Hugo and then MkDocs:
+* **Working with multiple repositories**: being new to git and CMake, it took me the entire _Community Bonding phase_ (Aug-Sep) to understand the current workflow and how to maintain it as far as possible.
+* **Running Allpix Squared on Windows Subsystem for Linux (WSL)**: To test the existing documentation, I attempted to run AP2 on WSL, and ran into quite a few issues. Eventually, I did manage to run an instance of AP2 on Ubuntu for Windows. Happy to report that the existing documentation needed no fixing! There is scope for enhancing the content for Windows users, in future.
+* **Eliminating Pandoc from the workflow**: This step turned out to be trickier than we'd anticipated.  
+  * It required converting the user manual content from LaTeX to Markdown for ease of use with static-site generators like Hugo and MkDocs.
+  * We had to test multiple plugins to convert LaTeX to HTML, and eventually settled on Mathjax for MkDocs.
+  * To ensure that the LaTeX equations were legible in both Gitlab as well as HTML, it was necessary to tweak the CMake files and edit the Markdown files at runtime only.  
 
-### Learnings
+My mentors made it all possible! 
 
 ## Summary
-Current state of the project
+Here's a list of tasks planned and executed through the course of the project:
+
+**Aug 17 - Sep 13, 2020: Research, discuss, and explore options ** 
+- [x] Understand the project requirements
+- [x] Install the Allpix2 software to identify missing info, if any, in the current docs
+- [x] Request the necessary credentials 
+- [X] ~~Create user workflows for different users of ap2~~
+- [x] Classify content by user role
+- [x] Check if the proposed build requires converting LaTeX files to Markdown
+- [x] Consolidate source repositories or understand how to work with multiple git repositories 
+- [ ] ~~Bonus: Test CLaaT as an option for tutorials~~
+
+**Sep 14 - Oct 19, 2020: Restructure, review, and enhance the content**
+- [ ] Review existing content, repo issues, and user classifications for missing information wrt user workflows 
+- [ ] Outline and test restructured content workflow for different users
+- [ ] Source and enhance missing content
+- [X] Convert LaTeX files to Markdown: WIP. Demo site ~~[here](https://ap2-demo.netlify.app/)(Docsy-Netlify)~~ [here](https://srao.web.cern.ch/srao/)(Mkdocs-Gitlab)
+   - [X] Website favicon
+   - [X] Broken links to chapters and sections within the manual
+   - [X] Missing figures
+   - [X] Missing/unformatted tables
+   - [X] Font size of the equations
+   - [X] Broken search function
+   - [X] Fragmented/missing content in some chapters (incorrect rendering and source file formatting issues)
+   - [X] Bibliography references
+- [X] Finalize user guide ~~and developer guide~~ TOC
+- [ ] Generate PDFs of the user ~~and developer~~ guides
+  - [X] Test content completeness
+  - [ ] Finalize styles (PDF css)
+  - [ ] Display equations correctly    
+- [ ] ~~Bonus: Structure content for tutorials from examples and issues~~
+- [ ] ~~Bonus: Setup a tutorial workflow for how-to examples~~
+
+**Oct 19 - Nov 30, 2020: Build the website** 
+- [ ] Understand and test the LaTeX-~~pandoc-~~MkDocs workflow
+   - [X] website
+   - [ ] PDF
+- [x] Build a website structure using ~~Hugo and Docsy~~Mkdocs
+- [ ] Test how to maintain the current automatic deployment and workflow using ~~Docsy~~MkDocs
+- [x] Pull content from Doxygen
+- [ ] Develop user ~~and developer~~ PDF guides from LaTeX or Markdown content
+   - [ ] Tweak PDF layout and theme
+   - [ ] Finalize equations and content display
+   - [X] Test PDF build and display on website 
+- [X] Finalize the look and feel of the project website (logo, colors, template, layout, links, usability, and Gitlab CI/CD) 
+   - [ ] ~~Include bibliography~~
+   - [ ] Update contributing instructions in readme and in the usermanual
+   - [ ] ~~Finalize Doxygen CSS~~
+   - [ ] Include images from training material
+   - [ ] Finalize equations display - inline and block
+- [ ] Author a quick style guide/shortcodes reference to help contributors maintain docs
 
 ### Highlights
 (the documentation that the open source project has merged into its repository
