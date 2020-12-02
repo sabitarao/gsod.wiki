@@ -9,7 +9,7 @@ My primary reasons for choosing them were:
 
 It was evident after I'd exchanged emails with both groups that DESY was it for me. (I intend to contribute to moja global as a volunteer after GSoD, so thank you for bringing us together, Google!) 
 
-It's risky going into the GSoD application phase with all your hopes pinned on a single org. But when you know, you know, I s'pose? :) I was excited enough to start working on prototypes for the DESY project way before Google even announced the selected candidates! It certainly helped channel my nervous energy as we waited for Google's list.
+It's risky going into the GSoD application phase with all your hopes pinned on a single org. But when you know, you know, I s'pose? :) I was excited enough to start working on a [prototype](https://ap2-demo.netlify.app/) for the DESY project way before Google even announced the selected candidates! It certainly helped channel my nervous energy as we waited for Google's list.
 
 The first time I met the project mentors Paul Schütze and Simon Spannagel on a video call, I realized this was going to be a fun but hectic project! Thankfully, their sense of humor and professionalism made my job easy. We quickly established an informal agenda to meet on weekly calls, while using internal chat as frequently as required. I even got a temporary email ID `srao@cern.ch`(!) for easy access to CERN systems.
 
@@ -20,22 +20,28 @@ The first time I met the project mentors Paul Schütze and Simon Spannagel on a 
 * **Infrastructure**: 
   * Streamline the documentation presentation, ideally with a fully-integrated website for news, manual and code reference. 
   * Keep the current automatic deployment and workflow intact
-* Bonus task: Streamline examples to follow a tutorial-like workflow
+* **Bonus task**: Streamline examples to follow a tutorial-like workflow
 
-### My initial proposal vs actual work done
+### My initial proposal
 In my [GSoD application](https://developers.google.com/season-of-docs/docs/participants/project-cernhsf-sabitar), I proposed the following deliverables:
 * A streamlined project website that integrates documentation, code reference, tutorials, and news. 
 * A restructured and reviewed user manual which separates content intended for users and developers, and includes previously missing information. 
 * A tutorials workflow from available examples of how-to documentation, FAQs, and commonly-faced issues.
 
-Of these tasks, I've successfully completed the first 2, as seen in [this website](https://srao.web.cern.ch/srao/). I had to revise my deliverables plan and exclude the tutorials workflow early in the project. It was evident that the tutorials needed more time than I'd originally planned.
+### Accomplishments
+Of my 3 proposed tasks, I've successfully completed the first 2, as seen in [this website](https://srao.web.cern.ch/srao/). The main features of this website are:
+* The user manual caters to users of different levels (novice, advanced, and developers).
+* The website allows seamless content search across the restructured user manual, code reference, and news articles.
+* The user manual content is in Markdown, and uses LaTeX only for the equations. This could encourage more contributions from users.
+
+I had to revise my proposal and exclude the tutorials task early in the project, as it needed more time than I'd originally planned.
 
 ### Challenges
-* Working with multiple repositories: 
-* Running Allpix Squared on Windows Subsystem for Linux
-* Figuring out how to display LaTeX with first Hugo and then MkDocs
+* Working with multiple repositories: being new to git and CMake, it took me the entire Community Bonding phase (Aug-Sep) to understand the current workflow and how to maintain it as far as possible.
+* Running Allpix Squared on Windows Subsystem for Linux (WSL): To test the existing documentation, I attempted to run AP2 on WSL and ran into quite a few issues. Eventually, I did manage to run an instance of AP2 on Ubuntu for Windows. Happy to report that the existing documentation needed no fixing! There is scope for enhancing the content for Windows users, in future.
+* Figuring out how to display LaTeX with first Hugo and then MkDocs:
 
-### Learnings and accomplishments
+### Learnings
 
 ## Summary
 Current state of the project
