@@ -17,7 +17,7 @@ The first time I met the project mentors Paul Schütze and Simon Spannagel on a 
 
 ### Project requirements
 
-### Initial proposal vs Actual work done
+### Initial proposal vs actual work done
 
 ### Challenges
 
