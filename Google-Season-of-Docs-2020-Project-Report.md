@@ -17,14 +17,16 @@ The first time I met the project mentors Paul Schütze and Simon Spannagel on a 
 
 ### Project requirements
 
-### Initial proposal vs Actual output
+### Initial proposal vs Actual work done
 
 ### Challenges
 
-### Accomplishments
+### Learnings and accomplishments
 
 ## Summary
+Current state of the project
 
 ### Highlights
+the documentation that the open source project has merged into its repository
 
 ### Open tasks
