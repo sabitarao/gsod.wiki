@@ -61,8 +61,7 @@ Here's a list of tasks I planned and executed through the course of the project:
 
 **Sep 14 - Oct 19, 2020: Restructure, review, and enhance the content**
 - [X] Review existing content, repo issues, and user classifications for missing information wrt user workflows 
-- [X] Outline and test restructured content workflow for different users
-   > Pending enhancements
+- [ ] Outline and test restructured content workflow for different users
 - [ ] Source and enhance missing content
 - [X] Convert LaTeX files to Markdown: WIP. Demo site ~~[here](https://ap2-demo.netlify.app/)(Docsy-Netlify)~~ [here](https://srao.web.cern.ch/srao/)(Mkdocs-Gitlab)
    - [X] Website favicon
@@ -75,6 +74,7 @@ Here's a list of tasks I planned and executed through the course of the project:
    - [X] Bibliography references
 - [X] Finalize user guide ~~and developer guide~~ TOC
 - [ ] Generate PDFs of the user ~~and developer~~ guides
+  > Partially complete
   - [X] Test content completeness
   - [ ] Finalize styles (PDF CSS)
   - [ ] Fix display of equations
@@ -82,12 +82,13 @@ Here's a list of tasks I planned and executed through the course of the project:
 - [ ] ~~Bonus: Setup a tutorial workflow for how-to examples~~
 
 **Oct 19 - Nov 30, 2020: Build the website** 
-- [ ] Understand and test the LaTeX-~~pandoc-~~MkDocs workflow
+- [ ] Understand and test the LaTeX-~~pandoc~~MkDocs workflow
    - [X] Website
    - [ ] PDF 
      > Pending enhancements
 - [x] Build a website structure using ~~Hugo and Docsy~~Mkdocs
 - [ ] Test how to maintain the current automatic deployment and workflow using ~~Docsy~~MkDocs
+  > Partially complete
 - [x] Pull content from Doxygen
 - [ ] Develop user ~~and developer~~ PDF guides from LaTeX or Markdown content
    - [X] Tweak PDF layout and theme
@@ -103,7 +104,7 @@ Here's a list of tasks I planned and executed through the course of the project:
    - [ ] Finalize equations display - ~~inline and~~ block
 - [ ] Author a quick style guide/shortcodes reference to help contributors maintain docs
 
-I've collated the items that are open or pending enhancements and corresponding fixes/solutions that I've already tried.
+I've collated the items that are open or pending enhancements, and corresponding fixes/solutions that I've already tried.
 
 ## Deliverables links
 Here are pertinent links for this project:
