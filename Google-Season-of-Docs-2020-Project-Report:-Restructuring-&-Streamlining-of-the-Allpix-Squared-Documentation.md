@@ -13,13 +13,27 @@ It's risky going into the GSoD application phase with all your hopes pinned on a
 
 The first time I met the project mentors Paul Schütze and Simon Spannagel on a video call, I realized this was going to be a fun but hectic project! Thankfully, their sense of humor and professionalism made my job easy. We quickly established an informal agenda to meet on weekly calls, while using internal chat as frequently as required. I even got a temporary email ID `srao@cern.ch`(!) for easy access to CERN systems.
 
-## About the project
+## Project requirements:
+* **Content**: 
+  * Separate the Allpix Squared documentation by user level: novice student, potential contributor, and seasoned developer
+  * Review the current user manual for potentially lacking information
+* **Infrastructure**: 
+  * Streamline the documentation presentation, ideally with a fully-integrated website for news, manual and code reference. 
+  * Keep the current automatic deployment and workflow intact
+* Bonus task: Streamline examples to follow a tutorial-like workflow
 
-### Project requirements
+### My initial proposal vs actual work done
+In my [GSoD application](https://developers.google.com/season-of-docs/docs/participants/project-cernhsf-sabitar), I proposed the following deliverables:
+* A streamlined project website that integrates documentation, code reference, tutorials, and news. 
+* A restructured and reviewed user manual which separates content intended for users and developers, and includes previously missing information. 
+* A tutorials workflow from available examples of how-to documentation, FAQs, and commonly-faced issues.
 
-### Initial proposal vs actual work done
+Of these tasks, I've successfully completed the first 2, as seen in [this website](https://srao.web.cern.ch/srao/). I had to revise my deliverables plan and exclude the tutorials workflow early in the project. It was evident that the tutorials needed more time than I'd originally planned.
 
 ### Challenges
+* Working with multiple repositories: 
+* Running Allpix Squared on Windows Subsystem for Linux
+* Figuring out how to display LaTeX with first Hugo and then MkDocs
 
 ### Learnings and accomplishments
 
@@ -27,6 +41,9 @@ The first time I met the project mentors Paul Schütze and Simon Spannagel on a 
 Current state of the project
 
 ### Highlights
-the documentation that the open source project has merged into its repository
+(the documentation that the open source project has merged into its repository
 
 ### Open tasks
+
+#### Must-haves
+#### Enhancements
