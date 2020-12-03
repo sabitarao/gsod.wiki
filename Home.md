@@ -1,1 +1,8 @@
-I participated in Google's Season of Docs 2020 with CERN-HSF. Click through the pages to read about my experience!
+### **Restructuring & Streamlining of the Allpix Squared Documentation**
+
+**Project Report**
+> 1. [About GSoD and the project requirements](https://github.com/sabitarao/gsod/wiki/1.-About-GSoD-and-the-project-requirements)
+> 1. [Accomplishments and challenges](https://github.com/sabitarao/gsod/wiki/2.-Accomplishments-and-challenges)
+> 1. [Tasks summary](https://github.com/sabitarao/gsod/wiki/3.-Tasks-summary)
+> 1. [Deliverables](https://github.com/sabitarao/gsod/wiki/4.-Deliverables)
+
