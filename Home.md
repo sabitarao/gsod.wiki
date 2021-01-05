@@ -1,3 +1,5 @@
+![Google Season of Docs logo](https://developers.google.com/season-of-docs/images/logo/SeasonofDocs_Icon_Grey_300ppi.png)
+
 ### **Restructuring & Streamlining of the Allpix Squared Documentation**
 
 **Project Report**
